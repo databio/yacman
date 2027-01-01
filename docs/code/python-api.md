@@ -101,7 +101,7 @@ with read_lock(ym) as locked_ym:
     print(locked_ym.to_dict())
 ```
 
-**Note:** These context managers are provided by the `ubiquerg` package and re-exported by yacman for convenience. For more details on the locking implementation, see the [ubiquerg documentation](https://github.com/databio/ubiquerg).
+**Note:** These context managers are provided by the `ubiquerg` package and re-exported by yacman for convenience. For more details on the locking implementation, see the [ubiquerg documentation](https://github.com/pepkit/ubiquerg).
 
 See the [tutorial](../notebooks/tutorial.ipynb) for more examples.
 
